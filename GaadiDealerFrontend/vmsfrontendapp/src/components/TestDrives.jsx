@@ -233,7 +233,7 @@ const TestDrives = () => {
             <p>Car not selected</p>
             }
              {
-              currentUser?
+              currentUser && car?
             <form onSubmit={submitHandler} className='form-body'>
               <div class="mb-3">
                 <label for="fullName" class="form-label">Full Name: </label>
