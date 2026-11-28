@@ -270,6 +270,9 @@ The payment workflow includes:
 4. Verifying payment signatures on the backend.
 5. Processing the verification result.
 
+
+
+  
 ## Screenshots
 
 ### User Page
